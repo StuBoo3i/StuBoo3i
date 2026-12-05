@@ -56,7 +56,7 @@ def build():
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td valign="top" width="280">
 
 ### Recent releases
 
@@ -67,7 +67,7 @@ def build():
 [All releases](https://github.com/StuBoo3i/TeXloom/releases)
 
 </td>
-<td valign="top" width="34%">
+<td valign="top" width="280">
 
 ### Notes
 
@@ -76,7 +76,7 @@ def build():
 [More on AgentNote](https://stuboo3i.github.io/AgentNote/)
 
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="280">
 
 ### Complex networks
 
