@@ -1,4 +1,4 @@
-Information Security · Complex Networks · Machine Learning · Large Language Models · Developer Tools
+Information Security · Complex Networks · Machine Learning · Large Language Models
 
 [TeXloom](https://stuboo3i.github.io/TeXloom/) · [Data Agents](https://github.com/StuBoo3i/Agent-KDDCup2026) · [个人网站](https://stuboo3i.github.io/) / [English](https://stuboo3i.github.io/index-en.html)
 

@@ -46,7 +46,7 @@ def build():
         date = instant.astimezone(datetime.timezone(datetime.timedelta(hours=8))).date()
         published.append(f'<p>{link(title, release["html_url"])}<br><sub>{date}</sub></p>')
 
-    return f"""Information Security · Complex Networks · Machine Learning · Large Language Models · Developer Tools
+    return f"""Information Security · Complex Networks · Machine Learning · Large Language Models
 
 [TeXloom](https://stuboo3i.github.io/TeXloom/) · [Data Agents](https://github.com/StuBoo3i/Agent-KDDCup2026) · [个人网站](https://stuboo3i.github.io/) / [English](https://stuboo3i.github.io/index-en.html)
 
