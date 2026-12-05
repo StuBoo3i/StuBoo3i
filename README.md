@@ -1,15 +1,11 @@
-# Research & engineering
+# Research notes & tools
 
-Interested in how language models use evidence, how data agents check their work, and where inference systems spend time and memory.
+I’m interested in how models use evidence, how data agents expose their intermediate work, and how inference gets measured.
 
-- **Evidence-grounded reasoning** · Can a model explain which part of a long document supports its answer? How does that answer change when the evidence changes?
-- **Data agents** · How can intermediate tables, tool outputs, and validation traces make an analysis easier to check?
-- **Inference systems** · When do caching and speculative decoding improve end-to-end latency, and what memory costs come with them?
+**Start here** · [Change the evidence. Does the answer follow?](https://stuboo3i.github.io/index-en.html#evidence) A short note and an interactive example of how to test whether an answer depends on its source. [中文版](https://stuboo3i.github.io/#evidence)
 
-### Projects & notes
+### Projects & reading
 
-- [TeXloom](https://github.com/StuBoo3i/TeXloom) · LaTeX writing workspace with visual editing, preview, and PDF compilation.
-- [Agent-KDDCup2026](https://github.com/StuBoo3i/Agent-KDDCup2026) · DataAgent-Bench starter-kit repository and experiments on heterogeneous data analysis.
-- [AgentNote](https://stuboo3i.github.io/AgentNote/) · Notes on LLMs, agents, and engineering.
-
-[Research site / 研究兴趣](https://stuboo3i.github.io/)
+- **[TeXloom](https://github.com/StuBoo3i/TeXloom)** · A LaTeX writing workspace with a visual editor and PDF preview. [Product tour](https://stuboo3i.github.io/TeXloom/) · [Releases](https://github.com/StuBoo3i/TeXloom/releases)
+- **[Agent-KDDCup2026](https://github.com/StuBoo3i/Agent-KDDCup2026)** · A working repository based on the DataAgent-Bench starter kit. [Challenge](https://dataagent.top/)
+- **[AgentNote](https://stuboo3i.github.io/AgentNote/)** · Notes on language models, agents, and engineering practice.
