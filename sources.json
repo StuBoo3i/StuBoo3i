@@ -1,49 +1,5 @@
 {
   "release_repositories": [
     "StuBoo3i/TeXloom"
-  ],
-  "notes": [
-    [
-      "大模型基础",
-      "https://stuboo3i.github.io/AgentNote/large-models/llm-basics.html"
-    ],
-    [
-      "Agent 基础",
-      "https://stuboo3i.github.io/AgentNote/agents/agent-basics.html"
-    ],
-    [
-      "Linux 基础命令",
-      "https://stuboo3i.github.io/AgentNote/servers/linux-basics.html"
-    ],
-    [
-      "Typer 命令行框架",
-      "https://stuboo3i.github.io/AgentNote/python/Typer.html"
-    ],
-    [
-      "Python dataclasses",
-      "https://stuboo3i.github.io/AgentNote/python/dataclasses.html"
-    ]
-  ],
-  "networks": [
-    [
-      "复杂网络基础",
-      "https://stuboo3i.github.io/ComplexNetwork/NetworkBa.html"
-    ],
-    [
-      "图论基础",
-      "https://stuboo3i.github.io/ComplexNetwork/Graph.html"
-    ],
-    [
-      "网络动力学",
-      "https://stuboo3i.github.io/ComplexNetwork/dynamics.html"
-    ],
-    [
-      "NetworkX 实战",
-      "https://stuboo3i.github.io/ComplexNetwork/NetworkX.html"
-    ],
-    [
-      "网络数据集",
-      "https://stuboo3i.github.io/ComplexNetwork/datasets.html"
-    ]
   ]
 }

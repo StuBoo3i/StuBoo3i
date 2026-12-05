@@ -1,4 +1,4 @@
-"""Build the profile from public releases and curated, published reading links."""
+"""Build the profile from public releases."""
 
 import datetime
 import html
@@ -28,10 +28,6 @@ def link(title, url):
     return f'<a href="{html.escape(url, quote=True)}">{html.escape(title)}</a>'
 
 
-def paragraphs(items):
-    return "\n".join(f"<p>{link(title, url)}</p>" for title, url in items)
-
-
 def build():
     sources = json.loads((ROOT / "sources.json").read_text(encoding="utf-8-sig"))
     releases = []
@@ -54,10 +50,6 @@ def build():
 
 [TeXloom](https://stuboo3i.github.io/TeXloom/) · [Data Agents](https://github.com/StuBoo3i/Agent-KDDCup2026) · [个人网站](https://stuboo3i.github.io/) / [English](https://stuboo3i.github.io/index-en.html)
 
-<table>
-<tr>
-<td valign="top" width="280">
-
 ### Recent releases
 
 {"\n".join(published)}
@@ -65,28 +57,6 @@ def build():
 <p>{link("Windows 安装包与更新说明", "https://github.com/StuBoo3i/TeXloom/releases/latest")}</p>
 
 [All releases](https://github.com/StuBoo3i/TeXloom/releases)
-
-</td>
-<td valign="top" width="280">
-
-### Notes
-
-{paragraphs(sources["notes"])}
-
-[More on AgentNote](https://stuboo3i.github.io/AgentNote/)
-
-</td>
-<td valign="top" width="280">
-
-### Complex networks
-
-{paragraphs(sources["networks"])}
-
-[More on ComplexNetwork](https://stuboo3i.github.io/ComplexNetwork/home.html)
-
-</td>
-</tr>
-</table>
 
 [How this updates](scripts/build_readme.py) · [Refresh history](https://github.com/StuBoo3i/StuBoo3i/actions/workflows/update-profile.yml)
 """
