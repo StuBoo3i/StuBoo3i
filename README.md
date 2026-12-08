@@ -4,6 +4,8 @@ Information Security · Complex Networks · Machine Learning · Large Language M
 
 ### Recent releases
 
+<p><a href="https://github.com/StuBoo3i/TeXloom/releases/tag/v1.02">TeXloom v1.02</a><br><sub>2026-12-08</sub></p>
+<p><a href="https://github.com/StuBoo3i/TeXloom/releases/tag/v1.01">TeXloom v1.01</a><br><sub>2026-12-08</sub></p>
 <p><a href="https://github.com/StuBoo3i/TeXloom/releases/tag/v1.0.0">TeXloom v1.0.0</a><br><sub>2026-12-04</sub></p>
 <p>LaTeX 写作与可视化编辑</p>
 <p><a href="https://github.com/StuBoo3i/TeXloom/releases/latest">Windows 安装包与更新说明</a></p>
